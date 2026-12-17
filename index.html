@@ -3,45 +3,44 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Check password strength in real time and get suggestions for creating stronger passwords.">
     <title>Password Strength Checker</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
   <body>
-    <main class="page">
+    <main class="wrap">
       <h1>Password Strength Checker</h1>
-      <p class="intro">Enter a password and instantly see whether it is Weak, Medium, Strong, or Very Strong.</p>
+      <p class="sub">Enter a password and instantly see whether it is Weak, Medium, Strong, or Very Strong.</p>
 
-      <section class="checker-card" aria-labelledby="checker-title">
-        <h2 id="checker-title">Password Strength</h2>
+      <section class="card">
+        <h2>Password Strength</h2>
 
-        <label class="field-label" for="password-input">Your password</label>
-        <div class="password-field">
-          <input id="password-input" name="password" type="password" autocomplete="new-password" spellcheck="false" placeholder="Enter a password to check">
-          <button class="field-action" id="toggle-password" type="button" aria-label="Show password" aria-pressed="false">Show</button>
+        <label class="label" for="password">Your password</label>
+        <div class="field">
+          <input id="password" type="password" placeholder="Enter a password to check">
+          <button class="show-btn" id="showBtn" type="button">Show</button>
         </div>
 
-        <div class="strength-row" aria-live="polite">
+        <div class="row">
           <span>Strength</span>
-          <span class="strength-label" id="strength-label" data-level="empty">Not checked</span>
+          <span class="level" id="levelText" data-level="empty">Not checked</span>
         </div>
-        <div class="strength-track" id="strength-track" role="progressbar" aria-label="Password strength" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Not checked">
-          <span class="strength-fill" id="strength-fill" data-level="empty"></span>
+        <div class="bar">
+          <span class="fill" id="fill" data-level="empty"></span>
         </div>
 
-        <div class="requirements">
+        <div class="req">
           <h3>Password requirements</h3>
-          <ul class="requirement-list">
-            <li data-requirement="length"><span class="requirement-mark" aria-hidden="true"></span><span>At least 8 characters</span></li>
-            <li data-requirement="uppercase"><span class="requirement-mark" aria-hidden="true"></span><span>Uppercase letters (A-Z)</span></li>
-            <li data-requirement="lowercase"><span class="requirement-mark" aria-hidden="true"></span><span>Lowercase letters (a-z)</span></li>
-            <li data-requirement="number"><span class="requirement-mark" aria-hidden="true"></span><span>Numbers (0-9)</span></li>
-            <li data-requirement="special"><span class="requirement-mark" aria-hidden="true"></span><span>Special characters (!@#$%^&amp;*)</span></li>
+          <ul class="req-list">
+            <li data-req="length"><span class="tick"></span>At least 8 characters</li>
+            <li data-req="uppercase"><span class="tick"></span>Uppercase letters (A-Z)</li>
+            <li data-req="lowercase"><span class="tick"></span>Lowercase letters (a-z)</li>
+            <li data-req="number"><span class="tick"></span>Numbers (0-9)</li>
+            <li data-req="special"><span class="tick"></span>Special characters (!@#$%^&amp;*)</li>
           </ul>
         </div>
 
-        <div class="suggestions" id="suggestions" aria-live="polite">
+        <div class="tips" id="tips">
           <h3>Suggestions</h3>
           <p>Start typing to get personalized suggestions.</p>
         </div>

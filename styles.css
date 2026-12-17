@@ -5,187 +5,140 @@
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-family: Arial, sans-serif;
   color: #1e293b;
   background: url("couple-bus-sunset_23-2151850184.jpg") center / cover no-repeat fixed;
   line-height: 1.5;
 }
 
-button,
-input {
-  font: inherit;
-}
-
-.page {
-  width: min(560px, calc(100% - 32px));
+/* Page box in the center */
+.wrap {
+  width: 560px;
+  max-width: calc(100% - 32px);
   margin: 56px auto;
 }
 
 h1 {
   margin: 0 0 10px;
   color: #fff;
-  text-shadow: 0 2px 12px rgb(0 0 0 / 45%);
-  font-size: clamp(30px, 5vw, 40px);
-  letter-spacing: -0.03em;
-  line-height: 1.15;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+  font-size: 40px;
   text-align: center;
 }
 
-.intro {
+.sub {
   margin: 0 0 28px;
   color: #fff;
-  text-shadow: 0 1px 8px rgb(0 0 0 / 50%);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.5);
   font-size: 16px;
-  line-height: 1.6;
   text-align: center;
 }
 
-h2,
-h3,
-p {
-  margin-top: 0;
-}
-
-.checker-card {
+/* White card */
+.card {
   padding: 28px;
-  border: 1px solid #e8edf4;
   border-radius: 12px;
   background: #fff;
-  box-shadow: 0 10px 28px rgb(15 23 42 / 5%);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.15);
 }
 
-.checker-card h2 {
-  margin-bottom: 18px;
+.card h2 {
+  margin: 0 0 18px;
   font-size: 19px;
-  letter-spacing: -0.02em;
 }
 
-.field-label {
+.label {
   display: block;
   margin-bottom: 7px;
   color: #334155;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: bold;
 }
 
-.password-field {
+/* Password input + Show button */
+.field {
   position: relative;
-  width: 100%;
 }
 
-
-.password-field input {
+.field input {
   width: 100%;
-  min-height: 46px;
+  height: 46px;
   padding: 10px 64px 10px 12px;
   border: 1px solid #cbd5e1;
   border-radius: 7px;
-  outline: 0;
-  background: #fff;
-  color: #1e293b;
+  outline: none;
   font-size: 14px;
 }
 
-.password-field input:focus {
+.field input:focus {
   border-color: #1e293b;
-  box-shadow: 0 0 0 3px rgb(30 41 59 / 12%);
 }
 
-.password-field input::placeholder {
-  color: #94a3b8;
-}
-
-.field-action {
-  display: block;
+.show-btn {
   position: absolute;
   top: 8px;
   right: 6px;
   padding: 6px 10px;
-  border: 0;
+  border: none;
   background: transparent;
   color: #1e293b;
   cursor: pointer;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: bold;
 }
 
-.field-action:hover {
-  color: #0f172a;
-}
-
-.strength-row {
+/* Strength text row */
+.row {
   display: flex;
-  margin-top: 20px;
   justify-content: space-between;
-  margin-bottom: 8px;
+  margin: 20px 0 8px;
   color: #475569;
   font-size: 12px;
-  font-weight: 600;
+  font-weight: bold;
 }
 
-.strength-label[data-level="empty"] {
-  color: #64748b;
-}
+/* Strength text colors */
+.level[data-level="empty"] { color: #64748b; }
+.level[data-level="weak"] { color: #dc2626; }
+.level[data-level="medium"] { color: #d97706; }
+.level[data-level="strong"] { color: #2563eb; }
+.level[data-level="very-strong"] { color: #16a34a; }
 
-.strength-label[data-level="weak"] {
-  color: #dc2626;
-}
-
-.strength-label[data-level="medium"] {
-  color: #d97706;
-}
-
-.strength-label[data-level="strong"] {
-  color: #2563eb;
-}
-
-.strength-label[data-level="very-strong"] {
-  color: #16a34a;
-}
-
-.strength-track {
+/* Strength bar */
+.bar {
   height: 7px;
-  overflow: hidden;
   border-radius: 5px;
   background: #e9eef5;
+  overflow: hidden;
 }
 
-.strength-fill {
+.fill {
   display: block;
   width: 0;
   height: 100%;
-  border-radius: inherit;
-  transition: width 180ms ease, background-color 180ms ease;
+  border-radius: 5px;
+  transition: width 0.2s;
 }
 
-.strength-fill[data-level="weak"] {
-  background: #dc2626;
-}
+/* Bar colors */
+.fill[data-level="weak"] { background: #dc2626; }
+.fill[data-level="medium"] { background: #f59e0b; }
+.fill[data-level="strong"] { background: #3b82f6; }
+.fill[data-level="very-strong"] { background: #16a34a; }
 
-.strength-fill[data-level="medium"] {
-  background: #f59e0b;
-}
-
-.strength-fill[data-level="strong"] {
-  background: #3b82f6;
-}
-
-.strength-fill[data-level="very-strong"] {
-  background: #16a34a;
-}
-
-.requirements {
+/* Requirements list */
+.req {
   margin-top: 22px;
 }
 
-.requirements h3,
-.suggestions h3 {
-  margin-bottom: 10px;
+.req h3,
+.tips h3 {
+  margin: 0 0 10px;
   color: #334155;
   font-size: 13px;
 }
 
-.requirement-list {
+.req-list {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 9px 14px;
@@ -194,7 +147,7 @@ p {
   list-style: none;
 }
 
-.requirement-list li {
+.req-list li {
   display: flex;
   align-items: center;
   gap: 8px;
@@ -202,86 +155,69 @@ p {
   font-size: 11px;
 }
 
-.requirement-mark {
-  display: inline-grid;
+/* Small circle before each requirement */
+.tick {
   width: 16px;
   height: 16px;
-  flex: 0 0 16px;
-  place-items: center;
+  flex-shrink: 0;
   border: 1px solid #cbd5e1;
   border-radius: 50%;
+  text-align: center;
+  line-height: 15px;
 }
 
-.requirement-mark::before {
-  content: "";
-}
-
-.requirement-list li.is-met {
+/* Requirement done = green */
+.req-list li.done {
   color: #15803d;
 }
 
-.requirement-list li.is-met .requirement-mark {
+.req-list li.done .tick {
   border-color: #16a34a;
   background: #16a34a;
 }
 
-.requirement-list li.is-met .requirement-mark::before {
+.req-list li.done .tick::before {
   content: "✓";
   color: #fff;
   font-size: 10px;
-  font-weight: 700;
-  line-height: 1;
+  font-weight: bold;
 }
 
-.suggestions {
+/* Suggestions box */
+.tips {
   margin-top: 21px;
   padding: 13px 14px;
   border-radius: 7px;
   background: #f8fafc;
 }
 
-.suggestions h3 {
-  margin-bottom: 6px;
-}
-
-.suggestions p,
-.suggestions ul {
-  margin-bottom: 0;
+.tips p,
+.tips ul {
+  margin: 0;
   color: #64748b;
   font-size: 11px;
   line-height: 1.6;
 }
 
-.suggestions ul {
-  display: grid;
-  gap: 3px;
+.tips ul {
   padding-left: 17px;
 }
 
-:focus-visible {
-  outline: 3px solid rgb(30 41 59 / 35%);
-  outline-offset: 3px;
-}
-
+/* Mobile */
 @media (max-width: 560px) {
-  .page {
+  .wrap {
     margin: 36px auto;
   }
 
-  .checker-card {
+  h1 {
+    font-size: 32px;
+  }
+
+  .card {
     padding: 20px;
   }
 
-  .requirement-list {
+  .req-list {
     grid-template-columns: 1fr;
-    gap: 10px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
   }
 }

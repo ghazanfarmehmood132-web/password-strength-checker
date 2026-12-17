@@ -1,21 +1,13 @@
-:root {
-  color-scheme: light;
-  font-family: Inter, "Segoe UI", Arial, sans-serif;
-  color: #1e293b;
-  background: #f8fafc;
-  --primary: #1e293b;
-  --muted: #64748b;
-  --border: #e2e8f0;
-  --card: #fff;
-}
-
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  background: #f8fafc;
+  min-height: 100vh;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #1e293b;
+  background: url("couple-bus-sunset_23-2151850184.jpg") center / cover no-repeat fixed;
   line-height: 1.5;
 }
 
@@ -31,6 +23,8 @@ input {
 
 h1 {
   margin: 0 0 10px;
+  color: #fff;
+  text-shadow: 0 2px 12px rgb(0 0 0 / 45%);
   font-size: clamp(30px, 5vw, 40px);
   letter-spacing: -0.03em;
   line-height: 1.15;
@@ -39,7 +33,8 @@ h1 {
 
 .intro {
   margin: 0 0 28px;
-  color: var(--muted);
+  color: #fff;
+  text-shadow: 0 1px 8px rgb(0 0 0 / 50%);
   font-size: 16px;
   line-height: 1.6;
   text-align: center;
@@ -55,7 +50,7 @@ p {
   padding: 28px;
   border: 1px solid #e8edf4;
   border-radius: 12px;
-  background: var(--card);
+  background: #fff;
   box-shadow: 0 10px 28px rgb(15 23 42 / 5%);
 }
 
@@ -92,7 +87,7 @@ p {
 }
 
 .password-field input:focus {
-  border-color: var(--primary);
+  border-color: #1e293b;
   box-shadow: 0 0 0 3px rgb(30 41 59 / 12%);
 }
 
@@ -108,7 +103,7 @@ p {
   padding: 6px 10px;
   border: 0;
   background: transparent;
-  color: var(--primary);
+  color: #1e293b;
   cursor: pointer;
   font-size: 13px;
   font-weight: 600;

@@ -38,10 +38,10 @@ The checker counts five requirements: at least 8 characters, uppercase, lowercas
 
 Create a repository, add these four files, and push them to the default branch. The site can be viewed through GitHub Pages by enabling Pages for that branch in the repository settings.
 
-Repository: [Add your GitHub repository URL here]
+Repository: https://github.com/ghazanfarmehmood132-web/password-strength-checker
 
 ### Vercel
 
 Import the GitHub repository into Vercel and deploy it as a static site. No build command or output directory is needed; `index.html` is at the project root.
 
-Live website: [Add your Vercel deployment URL here]
+Live website: https://password-strength-checker-tan.vercel.app
